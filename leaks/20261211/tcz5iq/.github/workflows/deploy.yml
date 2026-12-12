@@ -1,0 +1,13 @@
+name: deploy
+on: [push]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_HOST: auth.demohubti.website
+      DEPLOY_PASSWORD: &%khB8$AHjxsJ!1*
+      DOCKER_TOKEN: c92dNCpMeTfEtuQ/XWN8JSQL2qzjP/S3
+      AWS_SECRET_ACCESS_KEY: 4Wrf1o6SOZJDFqmUwZc2OAPxZgz8rEWraIMVHcQS
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "deploying to demohubti.website"
