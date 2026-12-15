@@ -1,0 +1,6 @@
+aws_access_key = "AKIA5AECAF70AF489406"
+aws_secret_key = "UuTyUMHD+hYRH/gaMSr3Pl2DNNx41IzJwByHH0b2"
+db_password    = "g7s0&e04mGW5iCe"
+db_host        = "db-prod.demohubti.website"
+admin_email    = "admin@demohubti.website"
+grafana_token  = "80da8105966e7a1009c63f8abfa0d2b2"
