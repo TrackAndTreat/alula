@@ -1,0 +1,13 @@
+name: deploy
+on: [push]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_HOST: crm.demohubti.website
+      DEPLOY_PASSWORD: TizuZFFT
+      DOCKER_TOKEN: NLySEuu/01uVxEl1A0wc10cwpOQl2H84
+      AWS_SECRET_ACCESS_KEY: MzWCMr1cnCCiqglm3u8xETMLXKR2XBMu+OSMYX9K
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "deploying to demohubti.website"
