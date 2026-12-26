@@ -1,0 +1,13 @@
+name: deploy
+on: [push]
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      DEPLOY_HOST: payroll.demohubti.website
+      DEPLOY_PASSWORD: zlR4^6b4W
+      DOCKER_TOKEN: vDEzTVDQdkKWkmsB+A0j2O+E/hHsSsLU
+      AWS_SECRET_ACCESS_KEY: ZNH6ChWfmJVkP/162Sh3nAWZgl5FYj9tnMRZasUT
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "deploying to demohubti.website"
