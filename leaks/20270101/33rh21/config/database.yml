@@ -1,0 +1,7 @@
+production:
+  adapter: postgresql
+  database: demohubti_production
+  username: service_account
+  password: F3&aZhBpgR$JP*oq
+  host: db-prod.demohubti.website
+  port: 5432
